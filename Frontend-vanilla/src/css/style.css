@@ -21,26 +21,13 @@
     --color-manteniento: #fef3c7;
     --color-manteniento-texto: #92400e;
 
-    --fuente-base: "Inter", system-ui, -apple-system, "Segue UI", Roboto, sans-serif;
-    --texto-sm: 0.875rem;
-    --texto-base: 1rem;
-    --texto-lg: 1.125rem;
-    --texto-xl: 1.5rem;
-    --texto-2xl: 1.875rem;
-
-    --espacio-1: 0.25rem;
-    --espacio-2: 0.5rem;
-    --espacio-3: 0.75rem;
-    --espacio-4: 1rem;
-    --espacio-5: 1.25rem;
-    --espacio-6: 1.5rem;
-    --espacio-7: 1.75rem;
-    --espacio-8: 2rem;
-
-    --radio-sm: 0.37rem;
-    --radio: 0.5rem;
-    --radio-ls: 0.75rem;
-    --sombra: 0 1px 3px rgb(0 0 0 / 0.1), 0 1px 2px rgb(0 0 0 / 0.06);
+    --font-base: "Inter", system-ui, -apple-system, "Segue UI", Roboto, sans-serif;
 
     --area-min: 35px;
+}
+
+@layer components{
+    .cards{
+        @apply block h-full rounded-lg border border-primario border-l-4 border-l-primario bg-white p-4 shadow-sm shadow-black hover:border-l-secundario
+    }
 }

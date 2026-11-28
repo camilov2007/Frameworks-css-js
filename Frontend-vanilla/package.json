@@ -1,12 +1,13 @@
 {
-  "name": "Frontend-vanilla",
+  "name": "frontend-vanilla",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "vite",
-    "build": "vite build"
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "keywords": [],
   "author": "",
@@ -20,9 +21,6 @@
   },
   "packageManager": "pnpm@12.18.0",
   "type": "module",
-  "sripts": {
-    "preview": "vite preview"
-  },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "tailwindcss": "^4.3.5",
