@@ -7,11 +7,13 @@ export default defineConfig({
     build: {
         rollupOptions: {
             input: {
-             cursos: resolve(import.meta.dirname, 'index.html'),
-             detalle: resolve(import.meta.dirname, 'detalle-cursos.html'),
-             asignacion: resolve(import.meta.dirname, 'asignacion.html'),
-             municipios: resolve(import.meta.dirname, 'municipios.html'),
-             disponibilidad: resolve(import.meta.dirname, 'disponibilidad.html'),
+                inicio: resolve(import.meta.dirname, 'index.html'),
+                cursos: resolve(import.meta.dirname, 'src/views/es/consulta-cursos.html'),
+                detalle: resolve(import.meta.dirname, 'src/views/es/detalle-curso.html'),
+                asignacion: resolve(import.meta.dirname, 'src/views/es/asignacion.html'),
+                municipios: resolve(import.meta.dirname, 'src/views/es/Municipios.html'),
+                disponibilidad: resolve(import.meta.dirname, 'src/views/es/Disponibilidad.html'),
+                login: resolve(import.meta.dirname, 'src/views/es/login.html'),
             },
         },
     },

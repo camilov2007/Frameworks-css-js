@@ -1,36 +1,31 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Asignación de cursos</title>
-    <link rel="stylesheet" href="../../estilos/variables.css">
-    <link rel="stylesheet" href="../../estilos/base.css">
-    <link rel="stylesheet" href="../../estilos/componentes.css">
-    <link rel="stylesheet" href="../../estilos/layout.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consulta de cursos | Gestión de ambientes</title>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/style.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&display=swap">
-
 </head>
-<body> 
+<body>
     <header class="encabezado">
-     <p class="marca"><a href="../../../index.html">Gestion de ambientes e instructores</a></p>
-    <nav aria-label="Menú principal">
-        <ul class="menu">
-            <li><a href="../../../index.html" aria-current="page">inicio</a></li>
-            <li><a href="consulta-cursos.html" aria-label="Cursos">Cursos</a></li>
-            <li><a href="disponibilidad.html" aria-label="Disponibilidad">Disponibilidad</a></li>
-            <li><a href="municipios.html" aria-label="Municipios">Municipio</a></li>
-            <li><a href="asignacion.html" aria-label="Asignacion">Asignacion</a></li>
-          
-        </ul>
-    </nav>
-   </header>
-    <main>
+        <p class="marca">Gestión de ambientes e instructores</p>
+        <nav aria-label="Menú principal">
+            <ul class="menu">
+                <li><a href="../../../index.html">Cursos</a></li>
+                <li><a href="Municipios.html">Municipios</a></li>
+                <li><a href="Disponibilidad.html" aria-current="page">Disponibilidad</a></li>
+                <li><a href="asignacion.html">Asignacion</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="contenido">
         <section aria-labelledby="titulo-filtros">
-            <article>
+            <article class="tarjeta">
                 <h1 id="asignacion-cursos">Detalles del curso</h1>
-                <table>
+                <div class="tabla-contenedor" tabindex="0" role="region" aria-label="Horario del curso">
+                <table class="tabla">
                     <caption>Horario de la ficha 100001, Sede Centro, Aula 103</caption>
                     <thead>
                         <tr>
@@ -61,12 +56,12 @@
                         </tr>
                     </tbody>
                 </table>
+                </div>
             </article>
         </section>    
     </main>
-   <footer class="pie">
-    <p>Centro Agroforestal y Acuicola Arapaima - SENA Regional Putumayo</p>
-   </footer>
-    
+    <footer class="pie">
+        <p>Centro Agroforestal y Acuícola Arapaima - SENA Regional Putumayo</p>
+    </footer>
 </body>
 </html>
